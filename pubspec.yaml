@@ -1,0 +1,30 @@
+name: rafin
+description: RAFIN (Rafly Finance) - aplikasi pengelolaan keuangan pribadi.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  intl: ^0.19.0 # format Rupiah
+  shared_preferences: ^2.2.0 # menyimpan data di perangkat
+  pdf: ^3.11.1 # membuat struk PDF
+  printing: ^5.13.4 # pratinjau, bagikan, dan cetak PDF
+  file_picker: ^8.1.2 # menyimpan struk ke folder pilihan pengguna
+
+  # Dipakai di tahap berikutnya (tambahkan nanti dengan `flutter pub add`):
+  # sqflite, path, fl_chart
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

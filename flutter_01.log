@@ -1,0 +1,141 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d web-server --web-port 8080
+
+## exception
+
+_TypeError: Null check operator used on a null value
+
+```
+#0      ResidentHandlers.debugToggleBrightness (package:flutter_tools/src/resident_runner.dart:768:74)
+#1      TerminalHandler._commonTerminalInputHandler (package:flutter_tools/src/resident_runner.dart:1825:31)
+#2      TerminalHandler.processTerminalInput (package:flutter_tools/src/resident_runner.dart:1939:13)
+#3      Zone.runUnaryGuarded (dart:async/zone.dart:486:14)
+#4      _BufferingStreamSubscription._sendData (dart:async/stream_impl.dart:381:11)
+#5      _BufferingStreamSubscription._add (dart:async/stream_impl.dart:312:7)
+#6      _SyncBroadcastStreamController._sendData (dart:async/broadcast_stream_controller.dart:385:25)
+#7      _BroadcastStreamController.add (dart:async/broadcast_stream_controller.dart:257:5)
+#8      _AsBroadcastStreamController.add (dart:async/broadcast_stream_controller.dart:488:11)
+#9      Zone.runUnaryGuarded (dart:async/zone.dart:486:14)
+#10     _BufferingStreamSubscription._sendData (dart:async/stream_impl.dart:381:11)
+#11     _BufferingStreamSubscription._add (dart:async/stream_impl.dart:312:7)
+#12     _SinkTransformerStreamSubscription._add (dart:async/stream_transformers.dart:67:11)
+#13     _EventSinkWrapper.add (dart:async/stream_transformers.dart:13:11)
+#14     _StringAdapterSink.add (dart:convert/string_conversion.dart:231:11)
+#15     _StringAdapterSink.addSlice (dart:convert/string_conversion.dart:236:7)
+#16     _Utf8ConversionSink.addSlice (dart:convert/string_conversion.dart:316:20)
+#17     _ErrorHandlingAsciiDecoderSink.addSlice (dart:convert/ascii.dart:292:17)
+#18     _ErrorHandlingAsciiDecoderSink.add (dart:convert/ascii.dart:278:5)
+#19     _ConverterStreamEventSink.add (dart:convert/chunked_conversion.dart:70:18)
+#20     _SinkTransformerStreamSubscription._handleData (dart:async/stream_transformers.dart:115:24)
+#21     Zone.runUnaryGuarded (dart:async/zone.dart:486:14)
+#22     _BufferingStreamSubscription._sendData (dart:async/stream_impl.dart:381:11)
+#23     _BufferingStreamSubscription._add (dart:async/stream_impl.dart:312:7)
+#24     _SyncStreamControllerDispatch._sendData (dart:async/stream_controller.dart:798:19)
+#25     _StreamController._add (dart:async/stream_controller.dart:663:7)
+#26     _StreamController.add (dart:async/stream_controller.dart:618:5)
+#27     _Socket._onData (dart:io-patch/socket_patch.dart:2906:41)
+#28     Zone.runUnaryGuarded (dart:async/zone.dart:486:14)
+#29     _BufferingStreamSubscription._sendData (dart:async/stream_impl.dart:381:11)
+#30     _BufferingStreamSubscription._add (dart:async/stream_impl.dart:312:7)
+#31     _SyncStreamControllerDispatch._sendData (dart:async/stream_controller.dart:798:19)
+#32     _StreamController._add (dart:async/stream_controller.dart:663:7)
+#33     _StreamController.add (dart:async/stream_controller.dart:618:5)
+#34     new _RawSocket.<anonymous closure> (dart:io-patch/socket_patch.dart:2344:31)
+#35     _NativeSocket.issueReadEvent.issue (dart:io-patch/socket_patch.dart:1679:14)
+#36     _microtaskLoop (dart:async/schedule_microtask.dart:40:35)
+#37     _startMicrotaskLoop (dart:async/schedule_microtask.dart:49:5)
+#38     _runPendingImmediateCallback (dart:isolate-patch/isolate_patch.dart:127:13)
+#39     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:193:5)
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.50.1, on
+    Microsoft Windows [Version
+    10.0.19045.6466], locale en-ID) [778ms]
+    [32m•[39m Flutter version 3.50.1 on channel stable
+      at C:\flutter
+    [32m•[39m Upstream repository
+      https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision ae9b586f34 (3 weeks
+      ago), 2026-11-18 17:01:07 -0800
+    [32m•[39m Engine revision 4d35714800
+    [32m•[39m Dart version 3.14.0
+    [32m•[39m DevTools version 2.61.0
+    [32m•[39m Feature flags: enable-web,
+      enable-linux-desktop,
+      enable-macos-desktop,
+      enable-windows-desktop, enable-android,
+      enable-ios, cli-animations,
+      enable-native-assets, enable-record-use,
+      enable-swift-package-manager,
+      omit-legacy-version-file,
+      enable-lldb-debugging,
+      enable-uiscene-migration
+
+[32m[✓][39m Windows Version (10 Pro 64-bit, 22H2, 2009)
+    [3.8s]
+
+[33m[!][39m Android toolchain - develop for Android
+    devices (Android SDK version 36.0.0)
+    [1,594ms]
+    [32m•[39m Android SDK at
+      C:\Users\W10ML\AppData\Local\Android\sdk
+    [32m•[39m Emulator version 37.1.11.0 (build_id
+      15917651) (CL:N/A)
+    [31m✗[39m cmdline-tools component is missing.
+      Try installing or updating Android
+      Studio.
+      Alternatively, download the tools from
+      https://developer.android.com/studio#comm
+      and-line-tools-only and make sure to set
+      the ANDROID_HOME environment variable.
+      See
+      https://developer.android.com/studio/comm
+      and-line for more details.
+    [31m✗[39m Android license status unknown.
+      Run `flutter doctor --android-licenses`
+      to accept the SDK licenses.
+      See
+      https://flutter.dev/to/windows-android-se
+      tup for more details.
+
+[32m[✓][39m Chrome - develop for the web [15ms]
+    [32m•[39m Chrome at C:\Program
+      Files\Google\Chrome\Application\chrome.ex
+      e
+
+[31m[✗][39m Visual Studio - develop Windows apps [14ms]
+    [31m✗[39m Visual Studio not installed; this is
+      necessary to develop Windows apps.
+      Download at
+      https://visualstudio.microsoft.com/downlo
+      ads/.
+      Please install the "Desktop development
+      with C++" workload, including all of its
+      default components
+
+[32m[✓][39m Connected device (4 available) [342ms]
+    [32m•[39m Windows (desktop) • windows    •
+      windows-x64    • Microsoft Windows
+      [Version 10.0.19045.6466]
+    [32m•[39m Web Server (web)  • web-server •
+      web-javascript • Flutter Tools
+    [32m•[39m Chrome (web)      • chrome     •
+      web-javascript • Google Chrome
+      158.0.8127.108
+    [32m•[39m Edge (web)        • edge       •
+      web-javascript • Microsoft Edge
+      158.0.4370.61
+
+[32m[✓][39m Network resources [438ms]
+    [32m•[39m All expected network resources are
+      available.
+
+[33m![39m Doctor found issues in 2 categories.
+```

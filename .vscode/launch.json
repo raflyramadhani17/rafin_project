@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RAFIN Web (data tersimpan)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "web-server",
+      "args": ["--web-port", "8080"]
+    },
+    {
+      "name": "RAFIN Android",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}
